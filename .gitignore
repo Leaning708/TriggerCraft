@@ -1,0 +1,27 @@
+# Rust build outputs
+/target/
+**/*.rs.bk
+
+# Flutter / Dart build & ephemeral outputs
+app/build/
+app/.dart_tool/
+app/.pub/
+app/.pub-cache/
+app/.flutter-plugins-dependencies
+app/windows/flutter/ephemeral/
+app/macos/Flutter/ephemeral/
+app/linux/flutter/ephemeral/
+app/.idea/
+*.iml
+
+# Platform-specific third-party runtime binaries (keep scrcpy-server & README tracked)
+third_party/scrcpy/*.exe
+third_party/scrcpy/*.dll
+
+# Runtime / local data / OS metadata
+.triggercraft_data/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak

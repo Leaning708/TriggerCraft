@@ -1,0 +1,7 @@
+[package]
+name = "autoclicker-platform-android"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+autoclicker-core = { path = "../core" }

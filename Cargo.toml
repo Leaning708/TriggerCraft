@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/platform-windows",
+    "crates/platform-macos",
+    "crates/platform-android",
+    "crates/platform-adb",
+    "crates/platform-ios",
+    "crates/ffi",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
